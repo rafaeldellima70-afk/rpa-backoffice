@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block corpo %}
+<p>Enviamos um código de verificação para o seu e-mail.</p>
+{% if erro %}<p class="erro">{{ erro }}</p>{% endif %}
+<form method="post"><label>Código <input id="codigo" name="codigo"></label>
+<button id="confirmar" type="submit">Confirmar</button></form>{% endblock %}

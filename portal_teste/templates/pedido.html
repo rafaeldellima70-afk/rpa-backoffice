@@ -1,0 +1,19 @@
+{% extends "base.html" %}{% block corpo %}
+<h3>Pedido <span id="numero-pedido">{{ pedido_id }}</span></h3>
+<form method="post">
+  <label>Penalidade
+    <select id="penalidade" name="penalidade">
+      {% for x in penalidades %}<option {% if x == p.penalidade %}selected{% endif %}>{{ x }}</option>{% endfor %}
+    </select>
+  </label>
+  <button id="salvar-penalidade" type="submit">Salvar penalidade</button>
+</form>
+<h4>Tentativas de reembolso</h4>
+<table id="tentativas"><thead><tr><th>ID</th><th>Valor</th><th>Status</th><th>Ação</th></tr></thead><tbody>
+{% for t in p.tentativas %}
+<tr><td class="id">{{ t.id }}</td><td class="valor">R$ {{ t.valor }}</td><td class="status">{{ t.status }}</td>
+<td>{% if t.status == "Em processamento" %}
+<form method="post" action="/pedido/{{ pedido_id }}/concluir/{{ t.id }}" onsubmit="return confirm('Concluir esta tentativa?')">
+<button class="concluir" type="submit">Concluir</button></form>{% endif %}</td></tr>
+{% endfor %}
+</tbody></table>{% endblock %}
