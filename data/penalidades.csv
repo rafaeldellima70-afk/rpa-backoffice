@@ -1,0 +1,12 @@
+pedido_id,penalidade_correta,status
+900101,Cancelamento pelo seller,
+900102,Atraso no envio,
+900103,Sem penalidade,
+900104,Atraso no envio,
+900105,Atraso no envio,
+900106,Sem penalidade,
+900107,Produto indisponível,
+900108,Produto indisponível,
+900109,Atraso no envio,
+900110,Sem penalidade,
+999999,Sem penalidade,

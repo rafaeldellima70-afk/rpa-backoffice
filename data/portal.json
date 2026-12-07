@@ -1,0 +1,166 @@
+{
+  "900101": {
+    "penalidade": "Atraso no envio",
+    "tentativas": []
+  },
+  "900102": {
+    "penalidade": "Produto indisponível",
+    "tentativas": []
+  },
+  "900103": {
+    "penalidade": "Atraso no envio",
+    "tentativas": []
+  },
+  "900104": {
+    "penalidade": "Sem penalidade",
+    "tentativas": []
+  },
+  "900105": {
+    "penalidade": "Atraso no envio",
+    "tentativas": []
+  },
+  "900106": {
+    "penalidade": "Produto indisponível",
+    "tentativas": []
+  },
+  "900107": {
+    "penalidade": "Produto indisponível",
+    "tentativas": []
+  },
+  "900108": {
+    "penalidade": "Produto indisponível",
+    "tentativas": []
+  },
+  "900109": {
+    "penalidade": "Produto indisponível",
+    "tentativas": []
+  },
+  "900110": {
+    "penalidade": "Produto indisponível",
+    "tentativas": []
+  },
+  "900111": {
+    "penalidade": "Sem penalidade",
+    "tentativas": [
+      {
+        "id": "R110",
+        "valor": "-374,25",
+        "status": "Em processamento"
+      }
+    ]
+  },
+  "900112": {
+    "penalidade": "Produto indisponível",
+    "tentativas": [
+      {
+        "id": "R120",
+        "valor": "-422,15",
+        "status": "Em processamento"
+      },
+      {
+        "id": "R121",
+        "valor": "-629,27",
+        "status": "Em processamento"
+      }
+    ]
+  },
+  "900113": {
+    "penalidade": "Sem penalidade",
+    "tentativas": [
+      {
+        "id": "R130",
+        "valor": "-197,18",
+        "status": "Em processamento"
+      },
+      {
+        "id": "R131",
+        "valor": "-409,78",
+        "status": "Em processamento"
+      }
+    ]
+  },
+  "900114": {
+    "penalidade": "Produto indisponível",
+    "tentativas": [
+      {
+        "id": "R140",
+        "valor": "-941,65",
+        "status": "Em processamento"
+      }
+    ]
+  },
+  "900115": {
+    "penalidade": "Cancelamento pelo seller",
+    "tentativas": [
+      {
+        "id": "R150",
+        "valor": "-1.001,44",
+        "status": "Em processamento"
+      }
+    ]
+  },
+  "900116": {
+    "penalidade": "Produto indisponível",
+    "tentativas": []
+  },
+  "900117": {
+    "penalidade": "Atraso no envio",
+    "tentativas": [
+      {
+        "id": "R170",
+        "valor": "-789,71",
+        "status": "Em processamento"
+      },
+      {
+        "id": "R171",
+        "valor": "-335,64",
+        "status": "Em processamento"
+      }
+    ]
+  },
+  "900118": {
+    "penalidade": "Produto indisponível",
+    "tentativas": [
+      {
+        "id": "R180",
+        "valor": "-124,63",
+        "status": "Em processamento"
+      },
+      {
+        "id": "R181",
+        "valor": "-1.420,70",
+        "status": "Em processamento"
+      }
+    ]
+  },
+  "900119": {
+    "penalidade": "Produto indisponível",
+    "tentativas": [
+      {
+        "id": "R190",
+        "valor": "-314,97",
+        "status": "Em processamento"
+      },
+      {
+        "id": "R191",
+        "valor": "-1.420,69",
+        "status": "Em processamento"
+      }
+    ]
+  },
+  "900120": {
+    "penalidade": "Cancelamento pelo seller",
+    "tentativas": [
+      {
+        "id": "R200",
+        "valor": "-889,02",
+        "status": "Em processamento"
+      },
+      {
+        "id": "R201",
+        "valor": "-684,35",
+        "status": "Em processamento"
+      }
+    ]
+  }
+}
